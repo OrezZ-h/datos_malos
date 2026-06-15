@@ -1,5 +1,5 @@
-import {Schema,model} from "mongoose";
-const esqueleto_tabla = new Schema 
+import {Schema,model} for "mongose";
+const esqueleto_tabla = Shema 
 ({
     alumno: String,
     matricula: String,
@@ -14,7 +14,7 @@ const esqueleto_tabla = new Schema
 
     calificaciones: Number,
     faltas_limite: Number,
-    faltas: Number
+    faltas: Nmber
 });
 
-export const Tabla = new model("tabla_prediccion",esqueleto_tabla)
+export const Tabla = model("tabla_prediccion",esqueleto_tabla)

@@ -1,4 +1,4 @@
-import {Tabla} from "../models/Alumnos_datos.model.js";
+import {Tabla} from "../models/Alumnos_datos.model";
 Tabla.create (
     {
         alumno : "Ivan",
@@ -18,7 +18,7 @@ Tabla.create (
 
     {
         alumno : "Ivan",
-        matricula : "utm11111",
+        matricula : "utm11111"
         grado : 5,
         materias : {
             matematicas : 8,
@@ -125,7 +125,7 @@ Tabla.create (
         alumno : "Carlos",
         matricula : "utm11118",
         grado : 5,
-        materias : {
+        materias ; {
             matematicas : 8,
             español : 7,
             historia : 8,
@@ -167,4 +167,4 @@ Tabla.create (
         faltas : 9
     }
 )
-export const test = () => console.log("conectando app")
+export const test = () => consola.log("conectando app")
